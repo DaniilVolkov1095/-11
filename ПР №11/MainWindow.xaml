@@ -1,0 +1,77 @@
+﻿<Window x:Class="ПР__11.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ПР__11"
+        mc:Ignorable="d"
+        Title="Регулярные выражения" Height="370" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="50"></RowDefinition>
+           
+        </Grid.RowDefinitions>
+        
+        <Menu>
+            <MenuItem Header="Файл">
+                <MenuItem Header="Выход" Click="btnExit_Click"></MenuItem>
+            </MenuItem>
+            <MenuItem Header="Действия ">
+                <MenuItem Header="Решить 1 задание" Click="btntask1_Click"></MenuItem>
+                <MenuItem Header="Решить 2 задание" Click="btntask2_Click"></MenuItem>
+                <MenuItem Header="Очистить результаты" Click="btnClearResults_Click"></MenuItem>
+            </MenuItem>
+            
+            <MenuItem Header="Справочная информация">
+                <MenuItem Header="О программе" Click="btnAbout_Click"></MenuItem>
+            </MenuItem>
+        </Menu>
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid>
+                <GroupBox Header="1 задание">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="50"></RowDefinition>
+                            <RowDefinition Height="50"></RowDefinition>
+                            <RowDefinition Height="*"></RowDefinition>
+                        </Grid.RowDefinitions>
+                        <Label Content="ahb acb aeb aeeb adcb axeb"></Label>
+                        <Button Grid.Row="1"  x:Name="btntask1" Content="Решить 1 задание" Margin="80,0" Click="btntask1_Click"></Button>
+                        <ListBox x:Name="lbreshtask1" Grid.Row="2" Margin="40,5"></ListBox>
+                    </Grid>
+                </GroupBox>
+            </Grid>
+            
+                <Grid Grid.Column="1">
+                    <GroupBox Header="2 задание">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="50"></RowDefinition>
+                                <RowDefinition Height="50"></RowDefinition>
+                                <RowDefinition Height="*"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Label Content="aa a1a a22a a333a a4444a a55555a aba aca"></Label>
+                            <Button Grid.Row="1"  x:Name="btntask2" Content="Решить 2 задание" Margin="80,0" Click="btntask2_Click"></Button>
+                            <ListBox x:Name="lbreshtask2" Grid.Row="2" Margin="40,5"></ListBox>
+                        </Grid>
+                    </GroupBox>
+                </Grid>
+        </Grid>
+        <Grid Grid.Row="3">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Button x:Name="btnClearResults" Margin="40,5" Content="Очистить результаты" Click="btnClearResults_Click"></Button>
+            <Button x:Name="btnAbout" Margin="40,5" Content="О программе" Grid.Column="1" Click="btnAbout_Click"></Button>
+            <Button x:Name="btnExit" Margin="40,5" Grid.Column="2" Content="Выход" Click="btnExit_Click"></Button>
+        </Grid>
+    </Grid>
+</Window>
